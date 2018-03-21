@@ -12,6 +12,10 @@
 
 更新トリガーでもっと多くのことをやらせたいならObserverの実装も検討したら良さそう。
 
+## 追記
+https://github.com/hassaku63/exam_swe/pull/2 で対応済。
+スキルが完全にプロパティ連動する仕様とするなら `update_ability` と同じ要領で `update_skill` を定義してやればOK
+
 # データモデルに対応するクラス設計
 Charactor/Skillあたりは順当にいけばORMでマッピングする実装になることが想定される。
 今の実装で気がかりなのは以下の点
